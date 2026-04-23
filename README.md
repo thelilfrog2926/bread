@@ -39,7 +39,7 @@ https://grandemass.gostiljerestoran.rs/
 https://vseesa.granit-union.ru/
 https://p-nation.hand-und-herz.at/
 https://storage.googleapis.com/fernisbest.index.html
-https://
+https://crunchyroll.com
 https://vcsa.dahliaskye.com
 https://
 https://
